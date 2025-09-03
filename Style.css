@@ -1,0 +1,475 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+   
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding-left: 10px;
+    padding-right: 10px;
+
+}
+
+
+.logo-part img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.logo-h1 {
+    font-weight: bold;
+    font-size: 35px;
+}
+
+.logo-part {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.nav-btns a {
+    text-decoration: none;
+    color: black;
+    font-size: 25px;
+    font-weight: bold;
+    
+}
+
+.nav-btns a:hover {
+    background-color: navy;
+    transition: 0.3s ease;
+    padding: 5px;
+    color: aliceblue;
+}
+
+.nav-btns {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.langPart {
+    display: flex;
+    gap: 10px;
+    font-size: 25px;
+    align-items: center;
+}
+
+
+/* MAIN PART */
+
+
+
+.main-part {
+    display: flex;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-image: url(https://times-school.uz/img/banner.jpg);
+    width: 100;
+    flex-direction: column;
+    justify-content: center;
+
+
+}
+
+.TIME {
+    color: aliceblue;
+    font-size: 60px;
+    font-weight: bold;
+    text-shadow: 2px 4px 4px rgba(0, 0, 0, 0.7);
+}
+
+.twobuttons a {
+    text-decoration: none;
+    color: aliceblue;
+    background-color: navy;
+    padding: 20px 30px;
+    font-size: 25px;
+    border-radius: 15px;
+    width:25%;
+    text-align: center;font-weight: bold;
+}
+
+.twobuttons {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.smedia {
+    display: flex;
+    justify-content: end;
+}
+
+.smedia p {
+    font-size: 25px;
+    color: aliceblue;
+    text-shadow: 2px 2px 8px black;
+    margin-left: 70px;
+}
+
+.media-btns {
+    display: flex;
+    background-color: navy;
+    border: 2px solid blue;
+    border-radius: 50px;
+    gap: 30px;
+    margin: 30px;
+    padding: 15px 30px;
+}
+
+.media-btn {
+    display: flex;
+    border: 2px solid white;
+    border-radius: 50%;
+    padding: 8px;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s ease;
+}
+
+.media-btn:hover {
+    border-radius: 10px;
+    background-color: rgb(2, 8, 179);
+    transition: 0.3s ease;
+}
+
+
+/* ABOUT PART */
+
+
+.about {
+    display: flex;
+    justify-content: center;
+    color: navy;
+    font-size: 40px;
+    font-weight: bold;
+}
+.abtusjpg {
+    margin-left: 5px;
+    margin-bottom: 30px;
+}
+
+.imgvatext {
+    display: flex;
+    justify-content: space-around;
+}
+
+.p {
+    font-size: 24px;
+    font-family: monospace;
+    margin-left: 20px;
+}
+
+
+/* WHY CHOOSE PART */
+
+
+.banner {
+    border: 1px solid navy;
+    width: 30%;
+    border-radius: 10px;
+    text-align: center;
+    height: 350px;
+    padding: 10px;
+    transition: 0.5s ease;
+}
+
+.line {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 30px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.banner h6{
+    font-size: 20px;
+}
+
+.banner p{
+    font-size:20px ;
+    padding: 20px;
+
+}
+
+.m2introduction {
+    display: flex;
+    justify-content: center;
+    color: navy;
+    text-align: center;
+    font-size: 40px;
+}
+
+.banner:hover {
+    transition: 0.5s ease;
+    background-color: rgb(19, 19, 150);
+    color: aliceblue;
+    box-shadow: 6px 5px 5px rgba(0, 0, 0, 0.7);
+}
+
+.line img{
+    width: 100px;
+}
+
+/* COURSES PART */
+.cs-banner1 {background-image: url('content/Csharp1.png');}
+.cs-banner2 {background-image: url('content/python.png');}
+.cs-banner3 {background-image: url('content/1_ImTT0nd7BZUPe3S8XS_juA.png');}
+.cs-banner4 {background-image: url('content/what-is-java.png');}
+.cs-banner5 {background-image: url('content/HTMLCSS.jpg');}
+.cs-banner6 {background-image: url('content/js.jpg');}
+
+.cs-line {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+    gap: 30px;
+}
+
+.cs-line div{
+    display: flex;
+    align-items: center;
+    width: 30%;
+    height: 250px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 15px;
+}
+.cs-line h3 {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity visibility 0.5s ease;
+}
+
+.cs-line div:hover h3{
+    opacity: 1;
+    visibility: visible;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+    color: white;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 15px;
+    transition: opacity 0.5s ease-out;
+}
+
+.courses-part {
+    padding: 50px;
+    background-color: #FAF5FF;
+}
+.courses-part h1 {
+    text-align: center;
+    color: navy;
+}
+
+.cs-btn {
+    display: flex;
+    justify-content: center;
+}
+
+.cs-btn a {
+    display: block;
+    text-align: center;
+    width: 25%;
+    padding: 15px 50px;
+    background: navy;
+    font-size: 25px;
+    text-decoration: none;
+    color: white;
+    border-radius: 15px;
+}
+
+
+/* TEAMS */
+
+
+.team {
+    display: flex;
+    justify-content: center;
+    color: navy;
+    font-size: 40px;
+}
+
+.motivation {
+    font-size: 33px;
+    display: flex;
+    text-align: center;
+}
+
+.teacher {
+    margin: 5px;
+    border: 1px solid navy;
+    display: flex;
+    padding-top: 40px;
+    gap: 40px;
+    padding-bottom: 0px ;
+    padding-left: 60px;
+    font-size: 20px;
+    border-radius: 30px;
+    padding-right: 70px;
+}
+
+.engteacher {
+    padding: 10px;
+    display: inline-block;
+    background-color: navy;
+    color: white;
+    border-radius: 8px;
+}
+
+.teacher p {
+    font-size: 17px;
+}
+.result {
+    display: flex;
+    justify-content: center;
+    color: navy;
+    font-size: 40px;
+}
+
+.ieltsinfo {
+    display: flex;
+    color: white;
+    background-color: navy;
+    margin: 30px;
+    justify-content: space-between;
+    border-radius: 25px;
+}
+
+.ieltsinfo p {
+    font-size: 50px;
+}
+
+.ieltsinfo img {
+    padding: 30px;
+}
+
+.resultinfo {
+    justify-content: right;
+}
+
+.sertificatvatext {
+    display: flex;
+    font-size: 20px;
+    padding-top: 50px;
+    gap: 3px;
+}
+
+.sertificatvatext p {
+    padding-top: 60px;
+}
+
+.ism {
+    font-weight: bold;
+}
+
+.resultinfo {
+    display: flex;
+    padding-right: 50px;
+    align-items: center;
+}
+
+.resultinfo p {
+    line-height: 75px;
+}
+
+.overall-info {
+    line-height: 150px;
+}
+
+.adressbox h1 {
+    color: navy;
+}
+
+.ouradress {
+    display: flex;
+    color: navy;
+    justify-content: center;
+}
+
+.box {
+    display: flex;
+    justify-content: space-between;
+}
+
+.destination {
+    width: 60%;
+    padding-top: 50px;
+    padding-left: 40px;
+    font-size: 20px;
+    line-height: 60px;
+}
+
+.frambox {
+    width: 40%;
+    height: 500px;
+    display: flex;
+    gap: 0;
+}
+
+.dest {
+    font-weight: bolder;
+}
+
+.destination h1 {
+    text-align: center;
+}
+
+.destination p {
+    font-size: 30px;
+    font-style: italic;
+}
+
+.frambox iframe {
+    height: 100%;
+    position: relative;
+}
+
+.frambox p {
+    display: inline-block;
+    text-align: center;
+    background-color: navy;
+    color: aliceblue;
+    writing-mode: vertical-lr;
+    font-size: 35px;
+    margin-left: 0px;
+    margin-right: 0px;
+    font-weight: bold;
+}
+
+.adress {
+    margin-right: 5px;
+}
+
+footer {
+    background-color: navy;
+    color: whitesmoke;
+    display: flex;
+    justify-content: space-around;
+    line-height: 40px;
+    font-size: 23px;
+    padding-bottom: 80px;
+    padding-top: 30px;
+}
+
+footer a {
+    text-decoration: none;
+    color: white;
+}
+
+footer h6 {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.adr {
+    color: burlywood;
+}
